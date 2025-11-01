@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		C97C1FAE2EB6569600B6C0EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C97C1F982EB6569400B6C0EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C97C1F9F2EB6569400B6C0EA;
+			remoteInfo = JeopardyCounter;
+		};
+		C97C1FB82EB6569600B6C0EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C97C1F982EB6569400B6C0EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C97C1F9F2EB6569400B6C0EA;
+			remoteInfo = JeopardyCounter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C97C1FA02EB6569400B6C0EA /* JeopardyCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JeopardyCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C97C1FAD2EB6569600B6C0EA /* JeopardyCounterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JeopardyCounterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C97C1FB72EB6569600B6C0EA /* JeopardyCounterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JeopardyCounterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C97C1FA22EB6569400B6C0EA /* JeopardyCounter */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JeopardyCounter;
+			sourceTree = "<group>";
+		};
+		C97C1FB02EB6569600B6C0EA /* JeopardyCounterTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JeopardyCounterTests;
+			sourceTree = "<group>";
+		};
+		C97C1FBA2EB6569600B6C0EA /* JeopardyCounterUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JeopardyCounterUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C97C1F9D2EB6569400B6C0EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FAA2EB6569600B6C0EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FB42EB6569600B6C0EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C97C1F972EB6569400B6C0EA = {
+			isa = PBXGroup;
+			children = (
+				C97C1FA22EB6569400B6C0EA /* JeopardyCounter */,
+				C97C1FB02EB6569600B6C0EA /* JeopardyCounterTests */,
+				C97C1FBA2EB6569600B6C0EA /* JeopardyCounterUITests */,
+				C97C1FA12EB6569400B6C0EA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C97C1FA12EB6569400B6C0EA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C97C1FA02EB6569400B6C0EA /* JeopardyCounter.app */,
+				C97C1FAD2EB6569600B6C0EA /* JeopardyCounterTests.xctest */,
+				C97C1FB72EB6569600B6C0EA /* JeopardyCounterUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C97C1F9F2EB6569400B6C0EA /* JeopardyCounter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C97C1FC12EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounter" */;
+			buildPhases = (
+				C97C1F9C2EB6569400B6C0EA /* Sources */,
+				C97C1F9D2EB6569400B6C0EA /* Frameworks */,
+				C97C1F9E2EB6569400B6C0EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C97C1FA22EB6569400B6C0EA /* JeopardyCounter */,
+			);
+			name = JeopardyCounter;
+			packageProductDependencies = (
+			);
+			productName = JeopardyCounter;
+			productReference = C97C1FA02EB6569400B6C0EA /* JeopardyCounter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C97C1FAC2EB6569600B6C0EA /* JeopardyCounterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C97C1FC42EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounterTests" */;
+			buildPhases = (
+				C97C1FA92EB6569600B6C0EA /* Sources */,
+				C97C1FAA2EB6569600B6C0EA /* Frameworks */,
+				C97C1FAB2EB6569600B6C0EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C97C1FAF2EB6569600B6C0EA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C97C1FB02EB6569600B6C0EA /* JeopardyCounterTests */,
+			);
+			name = JeopardyCounterTests;
+			packageProductDependencies = (
+			);
+			productName = JeopardyCounterTests;
+			productReference = C97C1FAD2EB6569600B6C0EA /* JeopardyCounterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C97C1FB62EB6569600B6C0EA /* JeopardyCounterUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C97C1FC72EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounterUITests" */;
+			buildPhases = (
+				C97C1FB32EB6569600B6C0EA /* Sources */,
+				C97C1FB42EB6569600B6C0EA /* Frameworks */,
+				C97C1FB52EB6569600B6C0EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C97C1FB92EB6569600B6C0EA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C97C1FBA2EB6569600B6C0EA /* JeopardyCounterUITests */,
+			);
+			name = JeopardyCounterUITests;
+			packageProductDependencies = (
+			);
+			productName = JeopardyCounterUITests;
+			productReference = C97C1FB72EB6569600B6C0EA /* JeopardyCounterUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C97C1F982EB6569400B6C0EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C97C1F9F2EB6569400B6C0EA = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					C97C1FAC2EB6569600B6C0EA = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C97C1F9F2EB6569400B6C0EA;
+					};
+					C97C1FB62EB6569600B6C0EA = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C97C1F9F2EB6569400B6C0EA;
+					};
+				};
+			};
+			buildConfigurationList = C97C1F9B2EB6569400B6C0EA /* Build configuration list for PBXProject "JeopardyCounter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C97C1F972EB6569400B6C0EA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C97C1FA12EB6569400B6C0EA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C97C1F9F2EB6569400B6C0EA /* JeopardyCounter */,
+				C97C1FAC2EB6569600B6C0EA /* JeopardyCounterTests */,
+				C97C1FB62EB6569600B6C0EA /* JeopardyCounterUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C97C1F9E2EB6569400B6C0EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FAB2EB6569600B6C0EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FB52EB6569600B6C0EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C97C1F9C2EB6569400B6C0EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FA92EB6569600B6C0EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C97C1FB32EB6569600B6C0EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C97C1FAF2EB6569600B6C0EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C97C1F9F2EB6569400B6C0EA /* JeopardyCounter */;
+			targetProxy = C97C1FAE2EB6569600B6C0EA /* PBXContainerItemProxy */;
+		};
+		C97C1FB92EB6569600B6C0EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C97C1F9F2EB6569400B6C0EA /* JeopardyCounter */;
+			targetProxy = C97C1FB82EB6569600B6C0EA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C97C1FBF2EB6569600B6C0EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C97C1FC02EB6569600B6C0EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C97C1FC22EB6569600B6C0EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C97C1FC32EB6569600B6C0EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounter";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C97C1FC52EB6569600B6C0EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounterTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JeopardyCounter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JeopardyCounter";
+			};
+			name = Debug;
+		};
+		C97C1FC62EB6569600B6C0EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounterTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JeopardyCounter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JeopardyCounter";
+			};
+			name = Release;
+		};
+		C97C1FC82EB6569600B6C0EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounterUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JeopardyCounter;
+			};
+			name = Debug;
+		};
+		C97C1FC92EB6569600B6C0EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 78RQ3F25P8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Matthew-Savas.JeopardyCounterUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JeopardyCounter;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C97C1F9B2EB6569400B6C0EA /* Build configuration list for PBXProject "JeopardyCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C97C1FBF2EB6569600B6C0EA /* Debug */,
+				C97C1FC02EB6569600B6C0EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C97C1FC12EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C97C1FC22EB6569600B6C0EA /* Debug */,
+				C97C1FC32EB6569600B6C0EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C97C1FC42EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C97C1FC52EB6569600B6C0EA /* Debug */,
+				C97C1FC62EB6569600B6C0EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C97C1FC72EB6569600B6C0EA /* Build configuration list for PBXNativeTarget "JeopardyCounterUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C97C1FC82EB6569600B6C0EA /* Debug */,
+				C97C1FC92EB6569600B6C0EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C97C1F982EB6569400B6C0EA /* Project object */;
+}
